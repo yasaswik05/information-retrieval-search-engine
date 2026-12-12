@@ -3,6 +3,11 @@ import re
 from pathlib import Path
 from nltk.corpus import stopwords
 from nltk.stem import PorterStemmer, WordNetLemmatizer
+import nltk
+
+# Ensure required NLTK resources are available
+for resource in ["stopwords", "wordnet", "omw-1.4"]:
+    nltk.download(resource, quiet=True)
 
 class SearchEngine:
 
