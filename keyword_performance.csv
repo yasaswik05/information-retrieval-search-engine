@@ -1,0 +1,16 @@
+Method,Query,Average Time (ms),Matching Documents
+Inverted Index,jury,0.017313,8
+Inverted Index,election,0.018905,19
+Inverted Index,government,0.025518,31
+Inverted Index,president,0.02846,39
+Inverted Index,school,0.025933,34
+Balanced BST,jury,0.025108,8
+Balanced BST,election,0.030229,19
+Balanced BST,government,0.03577,31
+Balanced BST,president,0.036328,39
+Balanced BST,school,0.033874,34
+B-Tree,jury,0.032661,8
+B-Tree,election,0.033034,19
+B-Tree,government,0.032157,31
+B-Tree,president,0.030465,39
+B-Tree,school,0.026749,34
