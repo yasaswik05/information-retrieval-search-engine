@@ -1,0 +1,4 @@
+Phrase,Matching Documents,Validation
+grand jury,4,PASS
+the grand jury,2,PASS
+the grand jury said,0,PASS
